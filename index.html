@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SavitriNanda Public School, Shankarpur, Madhepura, Bihar. Admission open from Nursery to Class 10.">
+<title>SavitriNanda Public School | Shankarpur</title>
+<style>
+:root{
+  --blue:#123c7a;--dark-blue:#082957;--gold:#f4b323;--green:#0e9f8a;
+  --light:#f5f8ff;--text:#263449;--muted:#64748b;--white:#fff;
+  --shadow:0 10px 28px rgba(18,60,122,.10);--radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.65;background:#fff}
+a{color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+section{padding:72px 0}
+.section-heading{text-align:center;max-width:760px;margin:0 auto 38px}
+.tag{display:inline-block;color:var(--green);font-weight:800;font-size:12px;letter-spacing:1.8px;margin-bottom:8px}
+.section-heading h2{font-size:clamp(28px,4vw,40px);line-height:1.2;color:var(--blue);margin-bottom:12px}
+.section-heading p{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:800;border:2px solid transparent;transition:.25s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--dark-blue)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-outline{border-color:#fff;color:#fff;background:transparent}
+.btn-outline:hover{background:#fff;color:var(--blue)}
+/* Header */
+.top-strip{background:var(--dark-blue);color:#fff;text-align:center;padding:8px 4%;font-size:13px}
+.site-header{background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.06);position:sticky;top:0;z-index:1000}
+.header-inner{width:min(1180px,94%);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 0}
+.brand{display:flex;align-items:center;gap:13px;min-width:0}
+.logo-placeholder{width:58px;height:58px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--green));color:#fff;display:grid;place-items:center;font-size:26px;font-weight:900;flex-shrink:0}
+.school-name h1{font-size:clamp(15px,2vw,22px);line-height:1.25;color:var(--blue)}
+.school-name p{font-size:11px;letter-spacing:1.6px;color:var(--green);font-weight:800}
+.header-contact{text-align:right;flex-shrink:0}
+.header-contact p{font-size:12px;color:var(--muted)}
+.header-contact a{font-weight:900;color:var(--blue);text-decoration:none;font-size:18px}
+.main-nav{background:var(--blue);padding:0 4%;display:flex;justify-content:center;align-items:center}
+.nav-links{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:0}
+.nav-links a{color:#fff;text-decoration:none;font-size:13px;font-weight:800;padding:14px 13px;transition:.2s}
+.nav-links a:hover{color:var(--gold);background:rgba(255,255,255,.07)}
+.menu-toggle{display:none;background:transparent;color:#fff;border:0;font-size:27px;cursor:pointer;padding:5px}
+/* Hero */
+.hero{background:linear-gradient(135deg,rgba(8,41,87,.93),rgba(18,60,122,.83)),url("school.jpg");background-size:cover;background-position:center;background-repeat:no-repeat;color:#fff;padding:88px 5%;text-align:center;position:relative}
+.hero-content{max-width:900px;margin:auto}
+.hero-badge{display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 17px;font-size:14px;margin-bottom:22px}
+.hero-badge span{color:var(--gold);font-weight:800}
+.hero h2{font-size:clamp(38px,7vw,72px);line-height:1.08;margin-bottom:20px}
+.hero h2 span{color:var(--gold)}
+.hero-content>p{max-width:650px;margin:0 auto 28px;color:#e5edf9;font-size:17px}
+.hero-buttons{display:flex;justify-content:center;flex-wrap:wrap;gap:13px}
+.hero-stats{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:42px}
+.stat{min-width:145px;padding:15px 22px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.16);border-radius:14px}
+.stat h3{color:var(--gold);font-size:20px}
+.stat p{font-size:12px;color:#e5edf9}
+/* About */
+.about-content{display:grid;grid-template-columns:1.5fr 1fr;gap:30px;align-items:stretch}
+.about-text,.about-box{padding:30px;border-radius:var(--radius);box-shadow:var(--shadow);background:#fff}
+.about-text h3{color:var(--blue);font-size:25px;margin-bottom:15px}
+.about-text p{color:var(--muted);margin-bottom:13px}
+.about-highlight{margin-top:20px;padding:16px;border-left:4px solid var(--gold);background:var(--light);border-radius:8px}
+.about-box{background:linear-gradient(145deg,var(--blue),var(--dark-blue));color:#fff;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.big-icon{font-size:55px;margin-bottom:15px}
+.about-box h3{font-size:28px;line-height:1.25;margin-bottom:12px;color:var(--gold)}
+.about-box p{color:#e5edf9}
+/* Cards */
+.info-grid,.facility-grid,.teacher-grid,.highlight-grid,.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info-card,.facility-card,.teacher-card,.highlight-card,.contact-card{background:#fff;border:1px solid #e7edf7;border-radius:var(--radius);padding:25px;text-align:center;box-shadow:0 6px 22px rgba(18,60,122,.06);transition:.25s}
+.info-card:hover,.facility-card:hover,.teacher-card:hover,.highlight-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.info-icon,.facility-card .icon,.teacher-icon,.highlight-icon{font-size:38px;margin-bottom:12px}
+.info-card h3,.facility-card h3,.teacher-card h3,.highlight-card h3{color:var(--blue);font-size:18px;margin-bottom:8px}
+.info-card p,.facility-card p,.teacher-card p,.highlight-card p{color:var(--muted);font-size:14px}
+.facility-card{background:var(--light)}
+/* Admission */
+.admission-card{max-width:550px;margin:auto;text-align:center;padding:38px 25px;border-radius:24px;background:linear-gradient(145deg,#fff,#f3f7ff);border:1px solid #e4ebf6;box-shadow:var(--shadow)}
+.admission-card h3{color:var(--blue);font-size:23px}
+.admission-price{font-size:clamp(38px,6vw,55px);font-weight:900;color:var(--green);margin:8px 0}
+.admission-card p{color:var(--muted);margin-bottom:22px}
+.admission-note{margin-top:15px;font-weight:800;color:var(--blue)}
+/* Director */
+.director-card{max-width:780px;margin:auto;text-align:center;padding:35px;background:var(--light);border-radius:var(--radius);border:1px solid #e7edf7}
+.director-icon{font-size:50px}
+.director-card h3{font-size:25px;color:var(--blue)}
+.designation{color:var(--green);font-weight:800;margin-bottom:15px}
+.director-card>p:last-child{color:var(--muted);max-width:650px;margin:auto}
+/* Enquiry */
+.enquiry-box{max-width:720px;margin:auto;background:#fff;padding:32px;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid #e7edf7}
+.enquiry-box h3{text-align:center;color:var(--blue);font-size:25px}
+.form-subtitle{text-align:center;color:var(--muted);margin:5px 0 25px}
+.form-group{margin-bottom:17px}
+.form-group label{display:block;font-weight:800;color:var(--blue);margin-bottom:6px}
+.form-group input,.form-group select{width:100%;padding:13px 14px;border:1px solid #d5dfed;border-radius:10px;font:inherit;background:#fff;outline:none}
+.form-group input:focus,.form-group select:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(14,159,138,.12)}
+.enquiry-box button{width:100%;font:inherit}
+.form-note{font-size:12px;color:var(--muted);text-align:center;margin-top:12px}
+/* Gallery */
+.gallery{background:#fff}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.gallery-item{overflow:hidden;border-radius:15px;background:#eaf2ff;box-shadow:var(--shadow)}
+.gallery-item img{width:100%;height:230px;object-fit:cover;display:block;transition:.4s}
+.gallery-item:hover img{transform:scale(1.06)}
+.gallery-caption{padding:13px;text-align:center;color:var(--blue);font-weight:800;background:#f8faff}
+/* Notice and highlights */
+.notice-board,.school-info-section{background:var(--light)}
+.notice-list{max-width:850px;margin:auto;display:grid;gap:18px}
+.notice-item{background:#fff;padding:22px;border-radius:12px;display:flex;align-items:center;gap:20px;border-left:5px solid var(--gold);box-shadow:0 5px 20px rgba(18,60,122,.06)}
+.notice-date{min-width:70px;background:var(--blue);color:#fff;padding:12px 8px;border-radius:10px;text-align:center;font-weight:900}
+.notice-date span{display:block;font-size:11px;color:var(--gold)}
+.notice-content h3{color:var(--blue);font-size:18px;margin-bottom:5px}
+.notice-content p{color:var(--muted);font-size:14px}
+.highlight-card{background:var(--light)}
+/* Map and contact */
+.school-map{margin-top:35px;background:#f5f8ff;padding:25px;border-radius:15px;text-align:center;border:1px solid #e7edf7}
+.school-map h3{color:var(--blue);font-size:24px;margin-bottom:8px}
+.school-map p{color:var(--muted);margin-bottom:20px}
+.school-map iframe{width:100%;height:350px;border:0;border-radius:12px;margin-bottom:20px}
+.contact-card{display:flex;align-items:center;text-align:left;gap:16px}
+.contact-icon{font-size:32px}
+.contact-card h3{color:var(--blue);font-size:17px}
+.contact-card p a{color:var(--green);font-weight:800;text-decoration:none;overflow-wrap:anywhere}
+/* Footer */
+footer{background:var(--dark-blue);color:#fff;padding:55px 5% 20px}
+.footer-content{width:min(1120px,100%);margin:auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}
+.footer-column h3{font-size:18px;color:var(--gold);margin-bottom:15px}
+.footer-column p{color:#d7e3f5;margin-bottom:12px;font-size:14px}
+.footer-column a{display:block;color:#d7e3f5;text-decoration:none;margin:7px 0;font-size:14px}
+.footer-column a:hover{color:var(--gold)}
+.footer-bottom{width:min(1120px,100%);margin:30px auto 0;border-top:1px solid rgba(255,255,255,.15);padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#cbd5e1;font-size:12px}
+.back-to-top{position:fixed;left:20px;bottom:20px;width:48px;height:48px;background:var(--gold);color:var(--dark-blue);border:0;border-radius:12px;font-size:25px;font-weight:900;display:grid;place-items:center;cursor:pointer;box-shadow:0 5px 20px rgba(0,0,0,.18);z-index:998;opacity:0;visibility:hidden;transition:.3s}
+.back-to-top.show{opacity:1;visibility:visible}
+.back-to-top:hover{background:#ffd15b;transform:translateY(-4px)}
+@media(max-width:900px){
+ .info-grid,.facility-grid,.teacher-grid,.highlight-grid,.contact-grid,.gallery-grid{grid-template-columns:repeat(2,1fr)}
+ .about-content{grid-template-columns:1fr}
+ .footer-content{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+ .header-inner{padding:11px 0;gap:8px}
+ .logo-placeholder{width:44px;height:44px;font-size:21px;border-radius:10px}
+ .school-name h1{font-size:14px}
+ .school-name p{font-size:9px;letter-spacing:1px}
+ .header-contact p{font-size:10px}
+ .header-contact a{font-size:15px}
+ .main-nav{display:block;padding:8px 5%}
+ .menu-toggle{display:block;margin-left:auto}
+ .nav-links{display:none;flex-direction:column;align-items:stretch;gap:0;padding-top:8px}
+ .nav-links.active{display:flex}
+ .nav-links a{width:100%;padding:11px 5px;border-top:1px solid rgba(255,255,255,.15)}
+ section{padding:52px 0}
+ .hero{padding:65px 5%}
+ .hero-content>p{font-size:15px}
+ .hero-stats{margin-top:30px}
+ .stat{min-width:115px;padding:12px}
+ .info-grid,.facility-grid,.teacher-grid,.highlight-grid,.contact-grid,.gallery-grid{grid-template-columns:1fr}
+ .about-text,.about-box,.enquiry-box{padding:23px}
+ .notice-item{padding:15px;gap:12px}
+ .notice-content h3{font-size:16px}
+ .gallery-item img{height:230px}
+ .school-map{padding:15px}
+ .school-map iframe{height:280px}
+ .footer-content{grid-template-columns:1fr;gap:22px}
+ .footer-bottom{flex-direction:column}
+ .back-to-top{left:15px;bottom:15px;width:44px;height:44px}
+}
+</style>
+</head>
+<body>
+<div class="top-strip">ADMISSION OPEN | Nursery to Class 10 | School Timing: 9:15 AM – 3:15 PM</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <!-- Logo baad mein add kar sakte hain: yahan logo image lagayein -->
+      <div class="logo-placeholder" aria-label="School logo placeholder">SN</div>
+      <div class="school-name">
+        <h1>SAVITRINANDA PUBLIC SCHOOL</h1>
+        <p>LEARN TODAY, LEAD TOMORROW</p>
+      </div>
+    </div>
+    <div class="header-contact">
+      <p>Call for Admission</p>
+      <a href="tel:9955118544">9955118544</a>
+    </div>
+  </div>
+</header>
+
+<nav class="main-nav" aria-label="Main navigation">
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+  <div class="nav-links" id="navLinks">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#school-info">School Info</a>
+    <a href="#facilities">Facilities</a><a href="#gallery">Gallery</a><a href="#notice">Notice</a>
+    <a href="#highlights">Highlights</a><a href="#teachers">Teachers</a><a href="#admission">Admission</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-badge">Welcome to <span>SavitriNanda Public School</span></div>
+    <h2>A Bright Future<br><span>Begins Here</span></h2>
+    <p>Quality Education, Strong Values and a Caring Environment for Every Child. Join us in building a brighter tomorrow.</p>
+    <div class="hero-buttons">
+      <a href="#admission" class="btn btn-gold">Apply for Admission</a>
+      <a href="#about" class="btn btn-outline">Explore Our School</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><h3>Nursery</h3><p>Early Learning</p></div>
+      <div class="stat"><h3>Class 10</h3><p>School Education</p></div>
+      <div class="stat"><h3>Day Boarding</h3><p>School Day Care</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-heading"><span class="tag">ABOUT OUR SCHOOL</span><h2>Education with Values</h2><p>A place where learning, discipline and confidence come together to shape young minds.</p></div>
+    <div class="about-content">
+      <div class="about-text">
+        <h3>Welcome to SavitriNanda Public School</h3>
+        <p>SavitriNanda Public School is located at Main Road, Shankarpur, Madhepura, Bihar.</p>
+        <p>We are committed to providing quality education, discipline and the overall development of every student.</p>
+        <p>Our aim is to develop confidence, knowledge, creativity and good values in every child.</p>
+        <div class="about-highlight"><strong>Our Vision:</strong> To inspire students to learn with confidence, grow with values and achieve their dreams.</div>
+      </div>
+      <div class="about-box"><div class="big-icon">🎓</div><h3>Learn Today,<br>Lead Tomorrow</h3><p>Every child deserves the opportunity to learn, grow and succeed.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="school-info-section" id="school-info">
+  <div class="container">
+    <div class="section-heading"><span class="tag">SCHOOL DETAILS</span><h2>School Information</h2><p>Important information about our school and educational facilities.</p></div>
+    <div class="info-grid">
+      <div class="info-card"><div class="info-icon">🏫</div><h3>School Name</h3><p>SavitriNanda Public School</p></div>
+      <div class="info-card"><div class="info-icon">📚</div><h3>Classes</h3><p>Nursery to Class 10</p></div>
+      <div class="info-card"><div class="info-icon">⏰</div><h3>School Timing</h3><p>9:15 AM to 3:15 PM</p></div>
+      <div class="info-card"><div class="info-icon">👨‍💼</div><h3>Founder & Director</h3><p>Amod Kumar</p></div>
+      <div class="info-card"><div class="info-icon">📍</div><h3>School Address</h3><p>Main Road, Shankarpur,<br>Madhepura, Bihar</p></div>
+      <div class="info-card"><div class="info-icon">🍱</div><h3>Day Boarding</h3><p>Day Boarding Facility</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="facilities">
+  <div class="container">
+    <div class="section-heading"><span class="tag">OUR FACILITIES</span><h2>Why Choose Our School?</h2><p>A supportive learning environment for education and overall development.</p></div>
+    <div class="facility-grid">
+      <div class="facility-card"><div class="icon">📚</div><h3>Smart Classes</h3><p>Modern and interactive learning experiences.</p></div>
+      <div class="facility-card"><div class="icon">💻</div><h3>Computer Education</h3><p>Technology-based learning for students.</p></div>
+      <div class="facility-card"><div class="icon">📖</div><h3>Library</h3><p>Reading and learning resources for children.</p></div>
+      <div class="facility-card"><div class="icon">⚽</div><h3>Sports & Games</h3><p>Physical activities and recreational learning.</p></div>
+      <div class="facility-card"><div class="icon">🛡️</div><h3>Safe Environment</h3><p>A caring and disciplined school environment.</p></div>
+      <div class="facility-card"><div class="icon">🍱</div><h3>Day Boarding</h3><p>Learning and care throughout the school day.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="admission">
+  <div class="container">
+    <div class="section-heading"><span class="tag">ADMISSIONS</span><h2>Admission Open</h2><p>Give your child the opportunity to learn and build a bright future.</p></div>
+    <div class="admission-card"><h3>Admission Charge</h3><div class="admission-price">₹12,000</div><p>For complete fee details, please contact the school director.</p><a href="#enquiry" class="btn btn-blue">Enquire for Admission</a><div class="admission-note">Nursery to Class 10</div></div>
+  </div>
+</section>
+
+<section id="teachers" class="school-info-section">
+  <div class="container">
+    <div class="section-heading"><span class="tag">OUR TEAM</span><h2>Meet Our Teachers</h2><p>Dedicated educators supporting students in their learning journey.</p></div>
+    <div class="teacher-grid">
+      <div class="teacher-card"><div class="teacher-icon">👨‍🏫</div><h3>Rahul Sir</h3><p>Teacher</p></div>
+      <div class="teacher-card"><div class="teacher-icon">👨‍🏫</div><h3>Manish Sir</h3><p>Teacher</p></div>
+      <div class="teacher-card"><div class="teacher-icon">👩‍🏫</div><h3>Priyam Madam</h3><p>Teacher</p></div>
+      <div class="teacher-card"><div class="teacher-icon">👨‍🏫</div><h3>Ujjwal Sir</h3><p>Teacher</p></div>
+      <div class="teacher-card"><div class="teacher-icon">👨‍🏫</div><h3>Neeraj Sir</h3><p>Teacher</p></div>
+      <div class="teacher-card"><div class="teacher-icon">👨‍🏫</div><h3>Sachin Sir</h3><p>Teacher</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="director">
+  <div class="container">
+    <div class="section-heading"><span class="tag">LEADERSHIP</span><h2>Director's Message</h2></div>
+    <div class="director-card"><div class="director-icon">👨‍💼</div><h3>Amod Kumar</h3><p class="designation">Founder & Director</p><p>Our mission is to provide quality education and create a bright future for every child. We believe that education builds confidence, character and opportunities for success.</p></div>
+  </div>
+</section>
+
+<section id="enquiry" class="school-info-section">
+  <div class="container">
+    <div class="section-heading"><span class="tag">ADMISSION ENQUIRY</span><h2>Start Your Child's Journey</h2><p>Fill in the details below to enquire about admission.</p></div>
+    <div class="enquiry-box">
+      <h3>Admission Enquiry Form</h3><p class="form-subtitle">Your enquiry will be prepared for our school WhatsApp number.</p>
+      <form id="admissionForm">
+        <div class="form-group"><label for="studentName">Student Name</label><input type="text" id="studentName" placeholder="Enter student's name" required></div>
+        <div class="form-group"><label for="parentName">Parent / Guardian Name</label><input type="text" id="parentName" placeholder="Enter parent name" required></div>
+        <div class="form-group"><label for="className">Admission Class</label><select id="className" required>
+          <option value="">Select Class</option><option>Nursery</option><option>LKG</option><option>UKG</option>
+          <option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option>
+          <option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option>
+        </select></div>
+        <div class="form-group"><label for="parentMobile">Parent Mobile Number</label><input type="tel" id="parentMobile" placeholder="Enter 10-digit mobile number" pattern="[0-9]{10}" maxlength="10" inputmode="numeric" required></div>
+        <button type="submit" class="btn btn-blue">Send Enquiry on WhatsApp</button>
+        <p class="form-note">WhatsApp will open with your enquiry. Please press Send in WhatsApp to submit.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-heading"><span class="tag">OUR GALLERY</span><h2>School Photo Gallery</h2><p>A glimpse of our school, learning environment and activities.</p></div>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="https://placehold.co/600x400/123c7a/ffffff?text=School+Building" alt="School Building" loading="lazy"><div class="gallery-caption">School Building</div></div>
+      <div class="gallery-item"><img src="https://placehold.co/600x400/0e9f8a/ffffff?text=Classroom" alt="School Classroom" loading="lazy"><div class="gallery-caption">Our Classroom</div></div>
+      <div class="gallery-item"><img src="https://placehold.co/600x400/f4b323/123c7a?text=School+Activities" alt="School Activities" loading="lazy"><div class="gallery-caption">School Activities</div></div>
+      <div class="gallery-item"><img src="https://placehold.co/600x400/123c7a/ffffff?text=Students" alt="School Students" loading="lazy"><div class="gallery-caption">Our Students</div></div>
+      <div class="gallery-item"><img src="https://placehold.co/600x400/0e9f8a/ffffff?text=Sports" alt="Sports and Games" loading="lazy"><div class="gallery-caption">Sports & Games</div></div>
+      <div class="gallery-item"><img src="https://placehold.co/600x400/f4b323/123c7a?text=School+Events" alt="School Events" loading="lazy"><div class="gallery-caption">School Events</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="notice-board" id="notice">
+  <div class="container">
+    <div class="section-heading"><span class="tag">LATEST UPDATES</span><h2>School Notice Board</h2><p>Important announcements and updates from SavitriNanda Public School.</p></div>
+    <div class="notice-list">
+      <div class="notice-item"><div class="notice-date">2026<span>ADMISSION</span></div><div class="notice-content"><h3>Admission Open</h3><p>Admissions are open from Nursery to Class 10. Contact the school for further details.</p></div></div>
+      <div class="notice-item"><div class="notice-date">9:15<span>AM</span></div><div class="notice-content"><h3>School Timing</h3><p>School timing is 9:15 AM to 3:15 PM.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="highlights">
+  <div class="container">
+    <div class="section-heading"><span class="tag">OUR STRENGTHS</span><h2>School Highlights</h2><p>Building knowledge, confidence and values for a brighter future.</p></div>
+    <div class="highlight-grid">
+      <div class="highlight-card"><div class="highlight-icon">📚</div><h3>Quality Education</h3><p>Focused learning and academic development for every student.</p></div>
+      <div class="highlight-card"><div class="highlight-icon">👨‍🏫</div><h3>Dedicated Teachers</h3><p>Caring educators guiding students in their learning journey.</p></div>
+      <div class="highlight-card"><div class="highlight-icon">🎨</div><h3>Student Activities</h3><p>Encouraging creativity, participation and confidence.</p></div>
+      <div class="highlight-card"><div class="highlight-icon">🍱</div><h3>Day Boarding</h3><p>A supportive environment throughout the school day.</p></div>
+      <div class="highlight-card"><div class="highlight-icon">🎓</div><h3>Nursery to Class 10</h3><p>Learning opportunities from early education to Class 10.</p></div>
+      <div class="highlight-card"><div class="highlight-icon">🌟</div><h3>Discipline & Values</h3><p>Developing good habits, responsibility and respect.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="school-info-section" id="contact">
+  <div class="container">
+    <div class="section-heading"><span class="tag">GET IN TOUCH</span><h2>Contact Our School</h2><p>We are happy to assist you with admission and school information.</p></div>
+    <div class="contact-grid">
+      <div class="contact-card"><div class="contact-icon">📞</div><div><h3>Call Us</h3><p><a href="tel:9955118544">9955118544</a></p></div></div>
+      <div class="contact-card"><div class="contact-icon">💬</div><div><h3>WhatsApp</h3><p><a href="https://wa.me/919955118544" target="_blank" rel="noopener">Chat with School</a></p></div></div>
+      <div class="contact-card"><div class="contact-icon">📘</div><div><h3>Facebook</h3><p><a href="https://www.facebook.com/share/1bcrb1wDMD/" target="_blank" rel="noopener">Visit Facebook Page</a></p></div></div>
+      <div class="contact-card"><div class="contact-icon">✉️</div><div><h3>Email Us</h3><p><a href="mailto:amodkumar9955118544@gmail.com">Send Email</a></p></div></div>
+    </div>
+    <div class="school-map">
+      <h3>Find Our School</h3><p>Main Road, Shankarpur, Madhepura, Bihar</p>
+      <iframe src="https://maps.google.com/maps?q=SavitriNanda%20Public%20School%20Shankarpur%20Madhepura%20Bihar&output=embed" title="Google Map showing SavitriNanda Public School" loading="lazy" allowfullscreen></iframe>
+      <a href="https://www.google.com/maps/search/?api=1&query=SavitriNanda+Public+School+Shankarpur+Madhepura+Bihar" target="_blank" rel="noopener" class="btn btn-blue">Get Directions on Google Maps</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-column"><h3>SAVITRINANDA PUBLIC SCHOOL</h3><p>Learn Today, Lead Tomorrow. Providing quality education, discipline and a bright future for every child.</p><p>Main Road, Shankarpur,<br>Madhepura, Bihar</p></div>
+    <div class="footer-column"><h3>Quick Links</h3><a href="#home">Home</a><a href="#about">About Us</a><a href="#school-info">School Information</a><a href="#facilities">Facilities</a><a href="#gallery">Gallery</a><a href="#teachers">Teachers</a><a href="#admission">Admission</a></div>
+    <div class="footer-column"><h3>Contact</h3><a href="tel:9955118544">Call: 9955118544</a><a href="https://wa.me/919955118544" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.facebook.com/share/1bcrb1wDMD/" target="_blank" rel="noopener">Facebook</a><a href="mailto:amodkumar9955118544@gmail.com">Email Us</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 SavitriNanda Public School. All Rights Reserved.</p><p>Designed with ❤️ for Education</p></div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const menuToggle = document.getElementById("menuToggle");
+  const navLinks = document.getElementById("navLinks");
+
+  menuToggle.addEventListener("click", function () {
+    navLinks.classList.toggle("active");
+    const isOpen = navLinks.classList.contains("active");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+  });
+
+  navLinks.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      navLinks.classList.remove("active");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation menu");
+      menuToggle.textContent = "☰";
+    });
+  });
+
+  const backToTop = document.getElementById("backToTop");
+  window.addEventListener("scroll", function () {
+    backToTop.classList.toggle("show", window.scrollY > 300);
+  });
+  backToTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  const admissionForm = document.getElementById("admissionForm");
+  admissionForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+    const studentName = document.getElementById("studentName").value.trim();
+    const parentName = document.getElementById("parentName").value.trim();
+    const className = document.getElementById("className").value;
+    const parentMobile = document.getElementById("parentMobile").value.trim();
+
+    if (!/^[0-9]{10}$/.test(parentMobile)) {
+      alert("Please enter a valid 10-digit mobile number.");
+      return;
+    }
+
+    const message =
+      "Admission Enquiry - SavitriNanda Public School%0A" +
+      "Student Name: " + encodeURIComponent(studentName) + "%0A" +
+      "Parent/Guardian Name: " + encodeURIComponent(parentName) + "%0A" +
+      "Admission Class: " + encodeURIComponent(className) + "%0A" +
+      "Parent Mobile: " + encodeURIComponent(parentMobile);
+
+    window.open("https://wa.me/919955118544?text=" + message, "_blank", "noopener");
+  });
+});
+</script>
+</body>
+</html>
